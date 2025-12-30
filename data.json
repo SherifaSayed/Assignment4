@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name":"shery",
+    "email": "shery@gmail.com",
+    "password": "07775000",
+    "age": 29
+  },
+  {
+    "id": 2,
+    "name":"samar",
+    "email": "samar@gmail.com",
+    "password": "88888",
+    "age": 25
+  },
+  {
+    "id":3,
+    "name":"sherifa",
+    "email": "shery@gmail.com",
+    "password": "07775000",
+    "age": 20
+  },
+  {
+    "id":3,
+    "name":"sherifa",
+    "email": "shery@gmail.com",
+    "password": "07775000",
+    "age": 20
+  }
+]
